@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Styling and JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Welcome to Advanced Styling and JavaScript</h1>
+
+  <!-- Responsive Layout Example -->
+  <section class="responsive-box">
+    <p>This box changes color and layout based on screen size.</p>
+  </section>
+
+  <!-- Interactive Quiz -->
+  <section id="quiz-section">
+    <h2>Quick Quiz</h2>
+    <p id="question">What is 2 + 2?</p>
+    <button onclick="checkAnswer(3)">3</button>
+    <button onclick="checkAnswer(4)">4</button>
+    <button onclick="checkAnswer(5)">5</button>
+    <p id="result"></p>
+  </section>
+
+  <!-- API Data -->
+  <section>
+    <h2>Random Joke</h2>
+    <button id="fetchJoke">Get Joke</button>
+    <p id="joke"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

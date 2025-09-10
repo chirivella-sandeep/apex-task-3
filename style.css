@@ -1,0 +1,27 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 20px;
+}
+
+/* Responsive Design Example */
+.responsive-box {
+  padding: 20px;
+  background-color: lightblue;
+  margin: 20px auto;
+  max-width: 500px;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  .responsive-box {
+    background-color: lightgreen;
+  }
+}
+
+@media (max-width: 480px) {
+  .responsive-box {
+    background-color: coral;
+    font-size: 18px;
+  }
+}
